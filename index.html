@@ -213,11 +213,15 @@
     font-size: 0.9375rem;
     font-weight: 500;
   }
-  .media {
+  .press {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 1rem;
     margin: 0.35rem 0 0;
     font-size: 0.9375rem;
-    color: var(--muted);
   }
+  .press-label { color: var(--muted); }
 
   .paper-fig {
     margin: 0.9rem 0 0.2rem;
@@ -391,8 +395,10 @@
             <a href="https://drive.google.com/file/d/1fMDsaUKjYc7yQLDR9fRC9hhQ484gfhYL/view">Paper</a>
             <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4823480">SSRN</a>
             <a href="https://libertystreeteconomics.newyorkfed.org/2026/08/has-broader-stock-market-participation-changed-how-interest-rates-affect-the-economy/">Liberty Street</a>
-            <a href="https://www.ft.com/content/ed41bea0-4b8d-47dc-9989-018bd85e52fd">FT coverage</a>
           </div>
+          <p class="press"><span class="press-label">Media coverage:</span>
+            <a href="https://www.ft.com/content/ed41bea0-4b8d-47dc-9989-018bd85e52fd">Financial Times</a>
+          </p>
           <details>
             <summary>Abstract</summary>
             <p>This paper studies how the rise in US households' participation in equity markets affects the transmission of macroeconomic shocks to the economy. I embed limited participation into a New Keynesian framework to analyze the individual and aggregate effects of higher participation. In the model, participants are more responsive to shocks than nonparticipants by having higher exposure to aggregate risk. However, higher participation reduces the exposure of the individual participant, thus lowering her consumption volatility. This translates into milder fluctuations in investment and asset prices. Model predictions are aligned with new micro-level evidence on the response of consumption to monetary shocks.</p>
@@ -424,9 +430,11 @@
           <div class="links">
             <a href="https://drive.google.com/file/d/1ucNqGCrWSA1_DyYhTa2jKaxMPezfHdUs/view">Paper</a>
             <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4859945">SSRN</a>
-              <a href="https://www.inc.com/rachel-suleymanov/corporate-credit-card-rate-score-lenders-borrowers-small-business-owners/91442552">Inc.</a>
-            <a href="https://tcf.org/content/commentary/three-charts-that-explain-why-credit-card-companies-are-fighting-an-interest-rate-cap/">TCF coverage</a>
           </div>
+          <p class="press"><span class="press-label">Media coverage:</span>
+            <a href="https://www.inc.com/rachel-suleymanov/corporate-credit-card-rate-score-lenders-borrowers-small-business-owners/91442552">Inc.</a>
+            <a href="https://tcf.org/content/commentary/three-charts-that-explain-why-credit-card-companies-are-fighting-an-interest-rate-cap/">TCF</a>
+          </p>
           <details>
             <summary>Abstract</summary>
             <p>How do large, national credit card lenders affect interest rates, the size of the credit card market, and household welfare? We answer this question by developing a novel theory in which national lenders strategically influence market-level and economy-wide interest rates. Our theory predicts that pass-through rates from bank funding costs to credit card spreads depend on market- and national-level shares, unlike perfect or monopolistic competition. These predictions are borne out in bank regulatory data: pass-through rates are 10% lower in markets where a bank is large (top 30% share) compared to all other markets in which the bank operates. We find similar results for banks with large national shares, and our results are robust to the exclusion of geography in the market definition. We then use these moments to discipline market power in our model and measure its costs. Moving from national oligopoly to perfect competition reduces credit card interest rates by 2pp, increases credit-to-GDP by 3.6pp, and yields a consumption equivalent gain between 0.03% and 0.15%.</p>
@@ -543,7 +551,7 @@
 
   <footer>
     <p>The views expressed here are my own and should not be interpreted as reflecting the views of the Federal Reserve Bank of New York or of anyone else associated with the Federal Reserve System.</p>
-    <p>Last updated October 2026</p>
+    <p>Last updated December 2026</p>
     <figure class="closing">
       <img src="alaska.jpg" alt="Juan Morelli in front of a glacier on the Kenai Peninsula, Alaska" width="1600" height="660" loading="lazy">
       <figcaption>Kenai Peninsula, Alaska</figcaption>
